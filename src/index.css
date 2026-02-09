@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sgp-blue: #1e3a8a;
+  --color-sgp-yellow: #facc15;
+}
